@@ -1,0 +1,13 @@
+{
+    "title":"Apple iphone 15(Teal,256gb)",
+    "price":77746,
+    "rating":{"rate":4.5,"ratings":10000,"reviews":250},
+    "features":[
+        "256 gb Rom",
+        "15.49 cm (6.1 inch) Super Retina XDR Display",
+        "48 MP + 12 MP |12 MP Front Camera",
+        "A17 Bionic Chip Processor",
+        "1 year manufacturer warranty for device and 6 months manufacturer warranty for in-box accessories including batteries from the date of purchase"
+     ],
+     "images":"../public/images/iphone15.jpg"
+}

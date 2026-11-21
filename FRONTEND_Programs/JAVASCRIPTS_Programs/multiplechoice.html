@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script>
+
+        var userdetails = {
+
+            email :"john@gmail.com", 
+
+            mobile: "+919876543211"
+
+        }
+
+        function LoginClick(){
+
+            var id = document.getElementById("txtId").value; 
+
+            if(id===userdetails.email){
+
+                document.write(`Activation mail sent to your email ${id}`);
+
+            } else if(id===userdetails.mobile){
+
+                document.write(`OTP sent to your mobile ${id}`);
+
+            } else {
+
+                    document.querySelector("p").innerHTML = `${id} doesnt' exists`;
+
+            }
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <dl>
+
+        <dt>Your email or mobile</dt>
+
+        <dd><input type="text" id="txtId"></dd>
+
+    </dl>
+
+    <button onclick="LoginClick()">Login</button>
+
+    <p></p>
+
+</body>
+
+</html>

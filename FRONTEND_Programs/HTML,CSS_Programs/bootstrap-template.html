@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+<style>
+    header{
+        padding:30px;
+        font-size:20px;
+        font-family: Arial;
+        background-color:rgb(72, 12, 128);
+        color: white;
+        display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .search-bar {
+                border: 1px solid white;
+                width: 300px;
+                display: flex;
+                flex-direction: row ;
+                justify-content:space-between ;
+                padding: 10px;
+                border-radius: 5px;
+                align-items: center;
+                font-size: 16px;
+                background-color: rgb(78,27,180);
+    }
+    .btn-command{
+        background-color: rgb(135, 52, 212);
+        padding: 5px;
+        border-radius: 5px;
+    }
+    nav span{
+        padding-right: 20px;
+    }
+    .shortcuts span{
+        padding-right:10px;
+    }
+    .bi-bootstrap{
+        font-size: 25px;
+    }
+    .shortcuts{
+        flex-direction: row;
+    }
+</style>
+</head>
+<body>
+    <header>
+    <div>
+<nav>
+    <span class="bi bi-bootstrap"></span>
+    <span>Docs</span>
+    <span>Examples</span>
+    <span>icons</span>
+    <span>Blogs</span>
+</nav>
+
+    </div>
+    <div>
+<div class="search-bar">
+    <span class="bi bi-search"> search</span>
+    <div class="btn-command">
+        <span class="bi bi-command"></span>
+        <span>K</span>
+    </div>
+</div>
+    </div>
+    <div>
+      <div class="shortcuts">
+        <aside>
+      <span class="bi bi-github"></span>
+      <span class=" bi bi-twitter-x"></span>
+      <span class="bi bi-opencollective"></span>
+      </aside>
+      <span>|</span>
+      <span>v5.3<span class="bi bi-chevron-down"></span></span>
+      <span>|</span>
+      <span class="bi bi-sun-fill"><span class="bi bi-chevron-down"></span></span>
+      </div>
+    </div>
+    </header>
+</body>
+</html>

@@ -1,0 +1,16 @@
+
+
+
+
+				int		float	bool	complex			strint	strfloat	  strbool		strcomplex		purestr
+
+int()				yes		YES		yes		NO				 Yes		NO			NO			NO			NO
+
+float()			YES		YES		YES		NO				YES		YES			NO			NO			NO
+
+bool()			---------------------------------  ----------------------------------- ----------------------------------- ---------------------------
+
+complex()		YES		YES		YES		YES				YES		YES			NO			YES			NO
+
+str()
+

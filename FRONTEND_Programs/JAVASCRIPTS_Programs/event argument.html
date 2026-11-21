@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script>
+
+        function Player(obj, e,...params){
+
+            console.log(`
+
+                Button Id : ${obj.id}\n 
+
+                Button Name : ${obj.name}\n
+
+                X Position : ${e.clientX} \n
+
+                Args : ${params}
+
+            `);
+
+            switch(obj.name){
+
+                case "Play": 
+
+                 document.querySelector("p").textContent = "Playing";
+
+                break
+
+                case "Pause": 
+
+                 document.querySelector("p").textContent = "Paused";
+
+                break
+
+                case "Stop": 
+
+                 document.querySelector("p").textContent = "Stoped";
+
+                break
+
+            }
+
+        }
+
+        function bodyload(){
+
+            document.getElementById("btnNext").addEventListener("click",(e)=>{
+
+
+
+                    console.log(`
+
+                    
+
+                        X : ${e.clientX} \n
+
+
+
+                        Button Id: ${e.target.id}
+
+                    
+
+                    `);
+
+
+
+            })
+
+        }
+
+    </script>
+
+</head>
+
+<body onload="bodyload()">
+
+    <button onclick="Player(this, event, 1, 'TV', ['Delhi', 'Hyd'])" id="btnPlay" name="Play">Play</button>
+
+    <button onclick="Player(this, event, 2, 'Mobile', {rate:4.2})" id="btnPause" name="Pause">Pause</button>
+
+    <button onclick="Player(this, event, 3, 'Watch', ['Hyd'])" id="btnStop" name="Stop">Stop</button>
+
+    <button id="btnNext">Next</button>
+
+    <p></p>
+
+</body>
+
+</html>

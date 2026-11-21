@@ -1,0 +1,117 @@
+		================================================================
+							4. complex()
+		================================================================
+=>Here complex() is Used converting  One Possible Type of Value into complex Type of Value.
+=>Syntax:    varname=complex(int / float / bool /str)
+----------------------------------------------------------------------------------------------------
+Example-1:   int type value into complex type: Possible
+----------------------------------------------------------------------------------------------------
+>>> a=10
+>>> print(a,type(a))
+10 <class 'int'>
+>>> b=complex(a)
+>>> print(b,type(b))
+(10+0j) <class 'complex'>
+>>> b=complex(-12)
+>>> print(b,type(b))
+(-12+0j) <class 'complex'>
+>>>
+---------------------------------------------------------------------------------------------------
+Example-2:   float type value into complex type: Possible
+----------------------------------------------------------------------------------------------------
+>>> a=1.2
+>>> print(a,type(a))
+1.2 <class 'float'>
+>>> b=complex(a)
+>>> print(b,type(b))
+(1.2+0j) <class 'complex'>
+>>> b=complex(0.1)
+>>> print(b,type(b))
+(0.1+0j) <class 'complex'>
+----------------------------------------------------------------------------------------------------
+Example-3:   bool type value into complex type: Possible
+----------------------------------------------------------------------------------------------------
+>>> a=True
+>>> print(a,type(a))
+True <class 'bool'>
+>>> b=complex(a)
+>>> print(b,type(b))
+(1+0j) <class 'complex'>
+>>> b=complex(False)
+>>> print(b,type(b))
+0j <class 'complex'>
+>>> b=complex(bool(int(float(0.0))))
+>>> print(b,type(b))
+0j <class 'complex'>
+----------------------------------------------------------------------------------------------------
+Example-4:   str type value into complex type
+----------------------------------------------------------------------------------------------------
+Case-1:  str int type into complex type :Possible
+----------------------------------------------------------------
+>>> a="12"
+>>> print(a,type(a))
+12 <class 'str'>
+>>> b=complex(a)
+>>> print(b,type(b))
+(12+0j) <class 'complex'>
+>>> b=complex("0")
+>>> print(b,type(b))
+0j <class 'complex'>
+----------------------------------------------------------------------------------
+Case-2:  str float type into  complex type: Possible
+---------------------------------------------------------------------------------
+>>> a="12.5"
+>>> print(a,type(a))
+12.5 <class 'str'>
+>>> b=complex(a)
+>>> print(b,type(b))
+(12.5+0j) <class 'complex'>
+>>> b=complex("1.5")
+>>> print(b,type(b))
+(1.5+0j) <class 'complex'>
+----------------------------------------------------------------
+Case-3:  str bool type into  complex type:NOT POssible
+----------------------------------------------------------------
+>>> a="True"
+>>> print(a,type(a))
+True <class 'str'>
+>>> b=complex(a)------------ValueError: complex() arg is a malformed string
+--------------
+NOTE
+--------------
+>>> b=complex(bool("False"))
+>>> print(b,type(b))
+(1+0j) <class 'complex'>
+----------------------------------------------------------------
+Case-4:  str complex type into  complex type: POssible
+----------------------------------------------------------------
+>>> a="2+3j"
+>>> print(a,type(a))
+2+3j <class 'str'>
+>>> b=complex(a)
+>>> print(b,type(b))
+(2+3j) <class 'complex'>
+-----------------
+>>> b=complex("2+3J")
+>>> print(b,type(b))
+(2+3j) <class 'complex'>
+-----------------
+>>> b=complex("2+3i")---------ValueError: complex() arg is a malformed string
+----------------------------------------------------------------
+Case-5: Pure Str into complex type: NOT POssible
+----------------------------------------------------------------
+>>> a="Python"
+>>> print(a,type(a))
+Python <class 'str'>
+>>> b=complex(a)----------------ValueError: complex() arg is a malformed string
+-------------------------
+>>> b=complex(len("PYTHON"))
+>>> print(b,type(b))
+(6+0j) <class 'complex'>
+>>> b=complex(len("PTHON"))
+>>> print(b,type(b))
+(5+0j) <class 'complex'>
+>>> a=complex(0b100)
+>>> print(a,type(a))
+(4+0j) <class 'complex'>
+------------------------------------------------------------------------------------------------------------------------------------------------

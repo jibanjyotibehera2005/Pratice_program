@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+
+    <script>
+
+        function ToggleClick(){
+
+            var btnToggle = document.getElementById("btnToggle");
+
+            btnToggle.className = (btnToggle.className==="bi bi-plus-lg")? "bi bi-x-lg" : "bi bi-plus-lg";
+
+            document.querySelector("p").className = (document.querySelector("p").className==="d-none")?"d-block":"d-none";
+
+        }
+
+    </script>
+
+</head>
+
+<body class="container-fluid pt-4">
+
+    <button onclick="ToggleClick()" class="btn btn-dark w-100 d-flex justify-content-between">
+
+        <span>What is Netflix?</span>
+
+        <span class="bi bi-plus-lg" id="btnToggle"></span>
+
+    </button>
+
+    <p class="d-none">
+
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi eaque alias tempore magni velit debitis! Beatae magni unde, a ea laboriosam dicta, porro exercitationem, perspiciatis dignissimos molestiae aut odit ullam! Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque et fugiat cupiditate molestias aliquam eligendi quidem delectus voluptatem, culpa eaque temporibus voluptas provident neque laborum amet repellendus quia officia quas.
+
+    </p>
+
+</body>
+
+</html>

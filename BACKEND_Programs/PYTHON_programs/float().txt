@@ -1,0 +1,90 @@
+		================================================================
+							2. float()
+		================================================================
+=>Here float() is Used converting  One Possible Type of Value into float Type of Value.
+=>Syntax:    varname=float(int / bool / complex /str)
+----------------------------------------------------------------------------------------------------
+Example-1:   int type value into float type:POSSIBLE
+----------------------------------------------------------------------------------------------------
+>>> a=12
+>>> print(a,type(a))
+12 <class 'int'>
+>>> b=float(a)
+>>> print(b,type(b))
+12.0 <class 'float'>
+>>> b=float(0)
+>>> print(b,type(b))
+0.0 <class 'float'>
+----------------------------------------------------------------------------------------------------
+Example-2:   bool type value into float type : POSSIBLE
+----------------------------------------------------------------------------------------------------
+>>> a=True
+>>> print(a,type(a))
+True <class 'bool'>
+>>> b=float(a)
+>>> print(b,type(b))
+1.0 <class 'float'>
+>>> b=float(False)
+>>> print(b,type(b))
+0.0 <class 'float'>
+----------------------------------------------------------------------------------------------------
+Example-3:   complex type value into float type: NOT POSSIBLE
+----------------------------------------------------------------------------------------------------
+>>> a=2+5.6j
+>>> print(a,type(a))
+(2+5.6j) <class 'complex'>
+>>> b=float(a)---------------TypeError: float() argument must be a string 
+----------------------------------------------------------------------------------------------------
+Example-4:   str type value into float type
+----------------------------------------------------------------------------------------------------
+Case-1:  str int type into  float type :POSSIBLE
+----------------------------------------------------------------
+>>> a="12"
+>>> print(a,type(a))
+12 <class 'str'>
+>>> b=float(a)
+>>> print(b,type(b))
+12.0 <class 'float'>
+>>> b=float("0")
+>>> print(b,type(b))
+0.0 <class 'float'>
+----------------------------------------------------------------------------------
+Case-2:  str float type into  float type :POSSIBLE
+---------------------------------------------------------------------------------
+>>> a="12.34"
+>>> print(a,type(a))
+12.34 <class 'str'>
+>>> b=float(a)
+>>> print(b,type(b))
+12.34 <class 'float'>
+-----------------
+NOTE
+---------
+>>> a="127.0.0.1"
+>>> b=float(a)--------------ValueError: could not convert string to float: '127.0.0.1'
+----------------------------------------------------------------
+Case-3:  str bool type into  float type: Not POSSIBLE
+----------------------------------------------------------------
+>>> a="True"
+>>> print(a,type(a))
+True <class 'str'>
+>>> b=float(a)------------ValueError: could not convert string to float: 'True'
+----------------------------------------------------------------
+Case-4:  str complex type into  float type: NOT POSSIBLE
+----------------------------------------------------------------
+>>> a="2+3.5j"
+>>> print(a,type(a))
+2+3.5j <class 'str'>
+>>> b=float(a)----------------ValueError: could not convert string to float: '2+3.5j'
+----------------------------------------------------------------
+Case-5: Pure Str into float type: NOT POSSIBLE
+----------------------------------------------------------------
+>>> a="PYTHON"
+>>> print(a,type(a))
+PYTHON <class 'str'>
+>>> b=float(a)------------------ValueError: could not convert string to float: 'PYTHON'
+>>> a="12.34abc"
+>>> print(a,type(a))
+12.34abc <class 'str'>
+>>> b=float(a)-----------------ValueError: could not convert string to float: '12.34abc'
+-------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,26 @@
+#program for Updating sal and comp name Based on Empno
+#OracleUpdateRecordEx2.py
+import oracledb as orc
+def recordupdate():
+    try:
+        con=orc.connect("system/tiger@localhost/orcl") #Step-2
+        curobj=con.cursor() #Step-3
+        #Step-4
+        #Accept the employee Values from Key Board
+        print("---------------------------------------------")
+        empno=int(input("Enter employee number for updating sal and comp name:"))
+        empsal=float(input("Enter employee new salary:"))
+        empcompname=input("Enter employee new company name:")
+        print("---------------------------------------------")
+        uq="update employee set sal=%f ,cname='%s' where eno=%d"
+        curobj.execute(uq % (empsal,empcompname,empno) )
+        con.commit()
+        if (curobj.rowcount > 0):
+            print("Record Updated in Table Successfully--verify")
+        else:
+            print("Record Not Updated")
+        print("---------------------------------------------")
+    except orc.DatabaseError as err:
+        print("Problem in Oracle DB:",err)
+#Main Program
+recordupdate()

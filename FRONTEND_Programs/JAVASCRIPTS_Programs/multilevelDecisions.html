@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var userdetails = {
+            username:"jiban_nit",
+            password:"jiban"
+        }
+        function LoginClick() {
+            var p=document.querySelector("p");
+            var username = document.getElementById("txtName").value;
+            var password = document.getElementById("txtPassword").value;
+            if (username === userdetails.username) {
+                if (password === userdetails.password) {
+                    document.write("login success");
+                } else {
+                    p.innerHTML = "Invalid password";
+                }
+            } else {
+                p.innerHTML = "Invalid username";
+            }
+        }
+    </script>
+
+</head>
+<body>
+    <dl>
+        <dt>User name</dt>
+        <dd><input type="text" id="txtName"></dd>
+        <dt>Password</dt>
+        <dd><input type="password" id="txtPassword"></dd>
+    </dl>
+    <button onclick="LoginClick()">Login</button>
+    <p></p>
+
+    
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../src/styles/ticket.css">
+    <style type="text/css" media="print">
+        aside{
+            display:none;
+        }
+        dl{
+            display:grid;
+            grid-template-columns: 4fr 8fr;
+        }
+        dt{
+            background-color: lightgray;
+        }
+        .container{
+            border:none;
+            background-color: none;
+            color:black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Ticket</h2>
+        <aside style ="border:1px solid black; width:150px;">
+            <div>Ads</div>
+            <img src="../public/images/genai.jpg" width="100" height="100">
+        </aside>
+        <dl>
+            <dt>Departure</dt>
+            <dd>Hyd</dd>
+            <dt>Date</dt>
+            <dd>20-jul-2026</dd>
+        </dl>
+    </div>
+</body>
+</html>

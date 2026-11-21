@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <style>
+
+        ul {
+
+            list-style: none;
+
+        }
+
+    </style>
+
+    <script>
+
+        function SubmitClick(){
+
+            document.querySelector("p").innerHTML = "";
+
+            var checkboxes = document.getElementsByName("course");
+
+            var p = document.querySelector("p");
+
+            for(var checkbox of checkboxes){
+
+                 if(checkbox.checked){
+
+                    p.innerHTML += checkbox.value + "<br>";
+
+                 }
+
+            }
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <ul>
+
+        <li><input onchange="SubmitClick()" type="checkbox" name="course" value="Java"> <label>Java</label> </li>
+
+        <li><input onchange="SubmitClick()" type="checkbox" name="course" value="UI"> <label>UI</label> </li>
+
+        <li><input onchange="SubmitClick()" type="checkbox" name="course" value="Python"> <label>Python</label> </li>
+
+        <li><input onchange="SubmitClick()" type="checkbox" name="course" value="Oracle"> <label>Oracle</label> </li>
+
+    </ul>
+
+    <button onclick="SubmitClick()">Submit</button>
+
+    <p></p>
+
+</body>
+
+</html>

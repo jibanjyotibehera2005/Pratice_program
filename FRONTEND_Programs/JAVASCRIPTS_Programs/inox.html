@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inox</title>
+<link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+<link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+<script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+<script src="../src/scripts/inox.js"></script>
+
+</head>
+
+<body class="container-fluid">
+
+<button id="btnBook" data-bs-target="#book" data-bs-toggle="modal" class="btn btn-primary mt-2">Quick Book</button>
+
+<div class="modal fade" id="book">
+
+  <div class="modal-dialog modal-fullscreen">
+
+        <div class="modal-content">
+
+         <div class="modal-header">
+
+            <h3 id="heading">Quick Booking</h3>
+              <button class="btn btn-close" data-bs-dismiss="modal"></button>
+
+                </div>
+
+             <div class="modal-body">
+
+               <div class="d-flex justify-content-between">
+
+                <select class="form-select" id="lstMovie">
+
+                  <option>Select Movie</option>
+
+             <option>SPIDERMAN BRAND NEW</option>
+
+            <option>THE ODYSSEY</option>
+
+            </select>
+
+ <select class="form-select mx-2" id="lstDate">
+
+         <option>Select Date</option>
+
+                               <option>3 Aug 2026</option>
+
+            <option>4 Aug 2026</option>
+
+ </select>
+
+ <select class="form-select" id="lstCinema">
+
+ <option>Select Cinema</option>
+
+ <option>PVR - AMEERPET</option>
+
+ <option>INOX - BHILLS</option>
+
+ </select>
+
+ <select class="form-select mx-2" id="lstTiming">
+
+              <option>Select Timing</option>
+
+              <option>10:30 AM</option>
+
+              <option>4:20 PM</option>
+
+      </select>
+
+ <button onclick="BookClick()" class="btn btn-primary" id="modalButton" data-bs-dismiss="modal">
+
+ Book
+
+              </button>
+
+              </div>
+
+ </div>
+ </div>
+
+          </div>
+
+          </div>
+
+     <div class="card p-2 w-25" id="summary" style="display: none;">
+
+         <img id="imgPoster" class="card-img-top" height="230">
+
+             <div class="card-header d-flex justify-content-between">
+
+             <div class="fw-bold">Booking Summary</div>
+
+            <div class="bi bi-ticket-detailed-fill"></div>
+
+                    </div>
+
+                <div class="card-body">
+
+                      <dl>
+
+                     <dt>Movie</dt>
+
+                <dd id="lblMovie"></dd>
+
+                      <dt>Date</dt>
+
+                 <dd id="lblDate"></dd>
+
+               <dt>Cinema</dt>
+
+             <dd id="lblCinema"></dd>
+
+             <dt>Timing</dt>
+
+           <dd id="lblTiming"></dd>
+
+          </dl>
+
+ </div>
+
+ <div class="card-footer">
+
+      <button onclick="ModifyClick()" data-bs-target="#book" data-bs-toggle="modal" class="btn btn-warning bi bi-pen-fill w-100"> Modify Booking</button>
+
+ </div>
+
+ </div>
+
+</body>
+
+</html>
+
+ 

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var position = 1;
+        function RightClick(){
+            position *=5;
+            document.querySelector("img").style.marginLeft = position + "px";
+        }
+        function LeftClick(){
+            position /=5;
+            document.querySelector("img").style.marginLeft = position + "px";
+        }
+
+    </script>
+</head>
+<body>
+    <button onclick="LeftClick()"> < </button>
+    <button onclick="RightClick()"> > </button>
+    <br><br>
+    <img src="../public/images/india flag.png" width="100" height="100">
+</body>
+</html>

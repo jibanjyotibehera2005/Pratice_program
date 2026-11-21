@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: grid;
+            grid-template-columns: 2fr 10fr;
+            padding:40px;
+        }
+        .card{
+            width: 250px;
+            border: 1px solid gray;
+            padding:20px;
+            margin:20px;
+            display:none;
+        }
+        main{
+            display:flex;
+            flex-direction:row;
+        }
+        nav{
+            font-size:20px;
+        }
+        nav div{
+            margin-bottom:20px;
+        }
+        .card:target{
+            background-color: black;
+            color: white;
+            border-radius:100%;
+            display:block;
+        }
+        </style>
+</head>
+<body>
+    <nav>
+        <div><a href="#html">HTML</a></div>
+        <div><a href="#css">CSS</a></div>
+        <div><a href="#javascript">JavaScript</a></div>
+    </nav>
+    <main>
+        <div class="card" id="html">
+            <h1>HTML</h1>
+            <ol>
+                <li>HTML stands for Hypertext Markup Language.</li>
+                <li>HTML is used to create the structure of web pages.</li>
+            </ol>
+        </div>
+        <div class="card" id="css">
+            <h1>CSS</h1>
+            <ol>
+                <li>CSS stands for Cascading Style Sheets.</li>
+                <li>CSS is used to style the appearance of web pages.</li>
+                </ol>
+                </div>
+        <div class="card" id="javascript">
+            <h1>JavaScript</h1>
+            <ol>
+                <li>JavaScript is a programming language used to create dynamic content on web pages.</li>
+                <li>JavaScript can be used for client-side and server-side development.</li>
+            </ol>
+        </div>
+        <div class="card" id="javascript">
+            <h1>JavaScript</h1>
+            <ol>
+                <li>JavaScript is a programming language used to create dynamic content on web pages.</li>
+                <li>JavaScript can be used for client-side and server-side development.</li>
+                </ol>
+            </div>
+    </main>
+</body>
+</html>

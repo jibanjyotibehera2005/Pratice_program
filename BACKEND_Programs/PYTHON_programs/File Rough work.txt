@@ -1,0 +1,120 @@
+				===================================================
+						Introduction to Files
+				===================================================
+Purpose				:  To Achieve the Data Persistency (Storing the Data Permanently)
+Definition of File		:  Collection of Records (Flat Files)
+Files Resides			: In Secondary Memory(HDD)
+What is File Name	: Named Location in Secondary Memory
+Definition of Stream	: Flow of Data Between Object of Main Memory and File of Secondary Memory
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Previous Program--Earlier Classes---->Non-Persistant Applications----Data / Result--Volatile/Temp
+										=> Input Taking from Key Board
+										=>Every Input Stored by default in Main Memory
+										=>We Do the Data Processing in Main Memory 
+										=>We do-Display the Data on the Console-Moniter
+									---------------------------------------------------------------------------
+Now-we enter in ----		Persistant Applications-Data / Result-we store Permanently
+									=> Input Taking from Key Board
+									=>Every Input Stored by default in Main Memory
+									=>We Do the Data Processing in Main Memory 
+									=>We do-Display the Data on the Console-Moniter
+									=>WE STORE RESULT OF THE PROGRAM PERMANENTLY-TWO APPROACHES
+												1. By using Files Concept
+												2. By using RDBMS Data Base Softwares 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+Operations on Files
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+		1. Write Operation
+		2. Read Operation
+---------------------------------------
+1.  Write Operation
+---------------------------------------
+Purpose: To Save OR Write OR Transfer Object Data of Main Memory into File of Secondary Memory.
+---------
+Steps:
+---------				1. Choose the File Name
+					2. Open the File Name in Write Mode 
+					3. Perform Cycle of Write Operations
+------------------
+Exceptions
+------------------		1. IOError
+					2. FileExistError
+					3. OSError
+---------------------------------------
+2. Read Operations
+---------------------------------------
+Purpose:  To Read OR Transfer Records from File of Secondary Memory into Objects of Main Memory.
+-----------
+Steps:			1.choose the file name 
+				2. open the file name in read mode
+				3. perform cycle of read operator
+Exceptions:
+				1. FileNotFoundError
+				2. EOFError
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+			Types of Files
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+				1. Text Files
+				2.  Binary Files
+-------------------------------
+1. Text File
+-------------------------------
+=>Text Files Contains the Data in the for form of Alphabets, Digits and Special Symbols
+=>Text Files are Denoted by a Letter Called 't' (By Default)
+Examples:			.py . cpp  .java .c
+					Flat Files   , .txt
+					.docx without images , elsx....etc
+-------------------------------
+2. Binary Files
+-------------------------------
+=>Data Stored in the form of Binary Format (i.e Pixels)
+=>Binary Files are Denoted by a Letter Called 'b'
+Examples:   All Images (.jpg, JPEG, .gif, .png...etc)
+			All Audio and Video Files (.mp3, .mp4, .avi .mvi  files...)
+			Document with Images-----
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+					File Opening Modes
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>The File Opening Modes Makes Us to Understand, in which  Mode, The file is Opening.
+=>In Python We have the Following  File Opning Modes
+				1. r--------------->
+				2. w-------------->1.   2.
+				3. a
+				-------
+				4. r+
+				5. w+
+				6. a+
+				---------
+				7. x---------------------Opening the NEW File EXCLUSIVELY in WRITE MODE Only Once
+											
+				8. x+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+					Number of Approaches to Open the File
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+			1. By using   open()
+			2. By using  'with open() as '
+--------------------------------------------------
+1. By using   open()
+--------------------------------------------------
+=>Syntax:      VarName=open("FileName","File Mode")		EX:						x=open("E:\\KVR\\stud.data", "r")
+=>Here Varname			:  Represents an Object of type <class, _io.TextIOWrapper>		
+								and File Pointer
+	       open()			: Used Opening the "FileName" in Specified  File Mode
+	       FileName		: Name of the File
+	       File Mode		:  r,w,a,r+,w+,a+,x,x+(Any One)
+	       Limitation		:   manual closing
+--------------------------------------------------
+2. By using  'with open() as '
+--------------------------------------------------
+			with    open("File Name", "File Mode")   as  VarName:
+				------------------------------------------------
+				------------------------------------------------
+				Block of Stmts--Performs File Operations
+				------------------------------------------------
+				------------------------------------------------
+			
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+

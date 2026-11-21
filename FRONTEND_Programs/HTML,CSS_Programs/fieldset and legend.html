@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .field{
+        display:grid;
+        grid-template-columns: 3fr 9fr;
+        font-family:Arial;
+        font-size:20px;
+        padding: 10px;
+    }
+    .control{
+        border:1px solid rgb(250,248,248);
+        padding:15px;
+        font-size:20px;
+        width:140px;
+        background-color: white;
+    }
+    fieldset{
+        border:8px double black;
+        box-shadow:4px 2px 2px gray;
+        width:500px;
+        margin-bottom:30px;
+        border-radius:10px;
+        margin-left:20px;
+        background-color: darkcyan;
+        color:white;
+
+    }
+    legend{
+        font-size:20px;
+        font-family:Arial;
+        background-color: rgb(87, 87, 87);
+        color:white;
+        padding: 5px;
+        width:150px;
+        text-align:center;
+        border-radius:10px;
+        box-shadow: 2px 2px 2px black;
+    }
+    body{
+        display: flex;
+        flex-direction: row;
+    }
+        
+        
+</style>
+<body>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <div class="field">
+            <div>User Name</div>
+            <div class="control"></div>
+        </div>
+        <div class="field">
+            <div>Age</div>
+            <div class="control"></div>
+            </div>
+            <div class="field">
+                <div>Last Name</div>
+                <div class="control"></div>
+            </div>
+            
+    </fieldset>
+    <fieldset>
+        <legend>Contact Details</legend>
+        <div class="field">
+            <div>City</div>
+            <div class="control"></div>
+        </div>
+        <div class="field">
+            <div>State</div>
+            <div class="control"></div>
+        </div>
+        <div class="field">
+            <div>mobile</div>
+            <div class="control"></div>
+        </div>
+    </fieldset>
+</body>
+</html>

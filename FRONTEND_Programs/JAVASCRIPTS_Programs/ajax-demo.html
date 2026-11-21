@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <script>
+        function bodyload(){
+            let products={};
+            let http=new XMLHttpRequest();
+            http.open("GET","../data/product.json",true);
+            http.send();
+            http.onreadystatechange=function(){
+                if(http.readyState==4){
+                    products=JSON.parse(http.responseText);
+                    document.getElementById("imgproduct").src=products.images;
+                    document.getElementById("lbltitle").textContent=products.title;
+                    document.getElementById("lblRating").innerHTML=<span class="bagde bg-sucess text-white">$
+                {products.rating}<span class="bi bi-star-fill"> </span></span> <span class="ms-2 fw-bold text-secondary">$
+                    {products.rating.ratings
+                    
+                }
+            }
+            http.send();
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
+
+</html>

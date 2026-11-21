@@ -1,0 +1,15 @@
+#Program for Swapping OR Interchanging Any Two Integer-Logic-3
+#ArithmeticOpEx5.py
+a=int(input("Enter Val of a: "))
+b=int(input("Enter Val of b: "))
+print("-"*50)
+print("\tOriginal Value of a={}".format(a))
+print("\tOriginal Value of b={}".format(b))
+print("-"*50)
+#Swapping Logic
+a=a+b
+b=a-b
+a=a-b
+print("\tSwapped Value of a={}".format(a))
+print("\tSwapped Value of b={}".format(b))
+print("-"*50)

@@ -1,0 +1,13 @@
+#FileOpenEx2.py
+fp=open("kvr1.data","a+")
+print("File Created and Opened in Write Mode")
+print("Type of fp=",type(fp))
+print("----------------------------------")
+print("File Opened in Read Mode")
+print("Type of fp=", type(fp))
+print("\tName of the File=",fp.name)
+print("\tFile Mode=", fp.mode)
+print("\tIs File Readable?=",fp.readable())
+print("\tIs File Writable?=",fp.writable())
+print("\tIs File Closed?=", fp.closed)
+print("----------------------------------")

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myntra</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        header{
+            background-color: whitesmoke;
+            padding: 20px;
+            font-family: Arial;
+            font-size: 18px;
+            display: flex;
+            flex-direction: row ;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .brand-logo {
+                  font-size:60px ; 
+                  font-family: Brush script MT;
+                  color: red;
+        }
+        nav{
+            font-weight:bold ;
+            display: flex;
+            flex-direction: row;
+            Align-item:center;
+            font-size: 16px;
+        }
+        nav span{
+            padding-right: 20px;
+        }
+        .search-bar{
+            background-color: rgb(288,227,227);
+            width:207px;
+            padding:10px;
+            font-size: 14px;
+            border-radius: 5px;
+            display: flex;
+            flex-direction:row;
+            justify-content: space-between;
+            color: gray;
+        }
+        .shortcut-item{
+            text-align: center;
+            font-size: 22px;
+            margin-right: 30px;
+        }
+        .shortcut-title{
+        font-size: 12px;
+        font-weight: bold;
+        }
+        .short-cut{
+            display: flex;
+            flex-direction: row;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <nav>
+                <span class="brand-logo">M</span>
+                <span>MEN</span>
+                <span>WOMEN</span>
+                <span>KIDS</span>
+                <span>HOME</span>
+                <span>BEAUTY</span>
+                <span>GENZ</span>
+                <span>STUDIO</span>
+            </nav>
+        </div>
+        <div>
+            <div class="search-bar">
+                <span class="bi bi-search"></span>
+                <span>search for product,brands and more</span>
+            </div>
+        </div>
+        <div class="short-cut">
+            <div class="shortcut-item">
+                <span class="bi bi-person"></span>
+                <br>
+                <span class="shortcut-title">profile</span>
+            </div>
+            <div class="shortcut-item">
+                <span class="bi bi-heart"></span>
+                <br>
+                <span class="shortcut-title">Whishlist</span>
+
+            </div>
+            <div class="shortcut-item"></div>
+            <span class="bi bi-bag"></span>
+            <br>
+            <span class="shortcut-title">Bag</span>
+            </div>
+        </div>
+    </header>
+</body>
+</html>

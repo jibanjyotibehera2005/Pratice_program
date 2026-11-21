@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes blink{
+            from{
+                opacity:0;
+            }
+            to{
+                opacity: 1;
+            }
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .title{
+            font-size:70px;
+            font-weight: bold;
+        }
+        .bi-heart-pulse-fill{
+            animation-name: blink;
+            animation-duration: 500ms;
+            animation-iteration-count: infinite;
+        }
+    </style>
+    <Link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+    <div>
+        <div class="title">
+            <span>C</span>
+            <span>a</span>
+            <span>r</span>
+            <span>d</span>
+            <span>i</span>
+            <span class="bi bi-heart-pulse-fill"></span>
+            <span>c</span>
+            <span>a</span>
+            <span>r</span>
+            <span>e</span>
+        </div>
+    </div>
+</body>
+</html>

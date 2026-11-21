@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function bodyload(){
+            window.document.images[0].src="../public/images/java.png";
+        
+        window.document.images[0].element[1].value="login";
+        window.document.form[1].element[2].value="Register";
+        }
+    </script>
+</head>
+<body onload="bodyload()">
+    <div>
+        <img width="100" height="100">
+    </div>
+    <div>
+        <form>
+            <h3>login</h3>
+            <dl>
+                <dt> user name</dt>
+                <dd><input type="text"></dd>
+            </dl>
+            <input type="button">
+        </form>
+    </div>
+    <div>
+        <form>
+            <h3>Register</h3>
+            <dl>
+                <dt>Email</dt>
+                <dd><input type="email"></dd>
+                <dt>Mobile</dt>
+                <dd><input type="text"></dd>
+            </dl>
+            <input type="button">
+        </form>
+    </div>
+</body>
+</html>

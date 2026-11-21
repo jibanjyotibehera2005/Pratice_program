@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+       var userdetails = {
+            card:"4444445555566667890",
+            cvv:"123",
+            expiry:"2027"
+        }
+        function verifycard() {
+            var cardnumber = document.getElementById("txtCard").value;
+            if (cardnumber === userdetails.card) {
+                document.getElementById("txtCVV").disabled = false;
+                document.getElementById("lstExpiry").disabled = false;
+            } else {
+                alert("Invalid card number");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>PAYMENT</h2>
+    <dl>
+        <dt>Card Number</dt>
+        <dd><input type="text" onblur="verifycard()" id="txtCard"></dd>
+        <dt>CVV</dt>
+        <dd><input disabled type="text" id="txtCVV" size="4"></dd>
+        <dt>Expiry Date</dt>
+        <select disabled id="lstExpiry">
+            <option >Select Expiry</option>
+            <option>2026</option>
+            <option>2027</option>
+            <option>2028</option>
+            </select>
+        </dd>
+    </dl>
+    <button disabled >Pay</button>
+</body>
+</html>

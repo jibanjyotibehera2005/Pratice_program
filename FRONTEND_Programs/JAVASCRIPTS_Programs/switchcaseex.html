@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function submitClick() {
+            var country = document.getElementById("lstCountry").value;
+            var mobile = document.getElementById("txtMobile").value;
+            switch (countryname) {
+                case "India":
+                    regExp=/^\+91\d{10}$/;
+                    break;
+                case "USA":
+                    regExp=/^\+\(1)\(\d{3}\)\s\d{3}-\d{4}$/;
+                    break;
+                case "UK":
+                    regExp=/^\+\(1)\(\d{3}\)\s\d{3}-\d{4}$/;
+                    break;
+            }
+        if (mobile.match(regExp)){
+            document.write('Mobile Verified Successfully..');
+        }else{
+            document.querySelector("p").innerHtml="invalidMobile number";
+            
+        }
+        }
+
+    </script>
+</head>
+<body>
+    <dl>
+        <dt>Select Country</dt>
+        <dd> 
+            <select id="lstCountry">
+                <option>Choose Country</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+            </select>
+        </dd>
+        <dt>Mobile Number</dt>
+        <dd>
+            <input type="text" id="txtMobile" >
+            </dd>
+    </dl>
+    <button onclick="submitClick()">Submit</button>
+    <p></p>
+</body>
+</html>

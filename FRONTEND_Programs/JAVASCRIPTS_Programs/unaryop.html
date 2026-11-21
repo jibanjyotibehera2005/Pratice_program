@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Viewer</title>
+
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+    <script>
+        function LoadRecipe(id) {
+            fetch(`https://dummyjson.com/recipes/${id}`)
+                .then(function (response) {
+                    return response.json();
+                })
+                .then(function (recipe) {
+                    document.getElementById("lblName").textContent = recipe.name;
+                    document.getElementById("imgPoster").src = recipe.image;
+                })
+                .catch(function (error) {
+                    console.log("Error:", error);
+                });
+
+            document.getElementById("seekBar").value = id;
+        }
+
+        var recipeId = 1;
+
+        function nextclick() {
+            if (recipeId < 50) {
+                recipeId++;
+                LoadRecipe(recipeId);
+            }
+        }
+
+        function prevclick() {
+            if (recipeId > 1) {
+                recipeId--;
+                LoadRecipe(recipeId);
+            }
+        }
+
+        function seekBarChange() {
+            recipeId = parseInt(document.getElementById("seekBar").value);
+            LoadRecipe(recipeId);
+        }
+    </script>
+</head>
+
+<body class="d-flex justify-content-center" onload="LoadRecipe(1)">
+
+    <div class="card p-2 mt-5" style="width:500px;">
+        
+        <div class="card-header text-center">
+            <h5 id="lblName"></h5>
+        </div>
+
+        <div class="card-body">
+            <div class="row align-items-center">
+
+                <div class="col-1 text-center">
+                    <button onclick="prevclick()" class="btn btn-dark">
+                        <span class="bi bi-chevron-left"></span>
+                    </button>
+                </div>
+
+                <div class="col-10">
+                    <img id="imgPoster" width="100%" height="300">
+
+                    <div class="mt-2">
+                        <input
+                            type="range"
+                            id="seekBar"
+                            class="form-range"
+                            min="1"
+                            max="50"
+                            value="1"
+                            onchange="seekBarChange()">
+                    </div>
+                </div>
+
+                <div class="col-1 text-center">
+                    <button onclick="nextclick()" class="btn btn-dark">
+                        <span class="bi bi-chevron-right"></span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
