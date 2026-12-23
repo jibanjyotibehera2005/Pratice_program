@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {%comment%} <h3>Unsorted Data</h3>
+    {{einfo}} <br>
+    <h3>sorted data deptid in asending </h3>
+    {{einfo}} {%endcomment%}
+    <table border="2">
+        <caption>Employees List</caption>
+        <tr style="background-color:cyan">
+            <th>empid</th>
+            <th>deptid</th>
+            <th>salary</th>
+            </tr>
+            {%for emp in einfo%}
+            <tr>
+                <td>{{emp.empid}}</td>
+                <td>{{emp.ename}}</td>
+                <td>{{emp.salary}}</td>
+                <td>{{emp.deptid}}</td>
+                <tr>
+                {% endfor %}
+    </table>
+</body>
+</html>

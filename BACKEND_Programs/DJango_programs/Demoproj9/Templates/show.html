@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% comment %} {%if Name and Age%}
+      <h3>Data Available</h3>
+       <h3> Name={{Name}} Age={{Age}}</h3>
+    {%else%}
+         {%if not Name%}
+            <h3>Name not Available </h3>
+    {% endif %}
+    {%if not Age%}
+       <h3>Age Not Available</h3>
+    {%endif%}
+    {%endif%} {% endcomment %}
+    {%if Name or Age%}
+    <h3>Data Available</h3>
+    <h3>Name={{name}}</h3>
+    <h3>Age={{Age}}</h3>
+    {%else%}
+    <h3>DAta not Available</h3>
+    {%endif%}
+
+</body>
+</html>

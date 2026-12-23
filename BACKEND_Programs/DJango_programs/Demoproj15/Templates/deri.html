@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    {% extends 'base.html' %}
+
+ 
+
+<head>
+
+    <title>Demo on Inh</title>
+
+</head>
+
+<body>
+
+    {%block content%}
+
+    {%filter upper %}
+
+        <h3>Rebirth Software Technologies
+
+    {%endfilter%}
+    <hr>
+
+        <h3>
+
+            Hiredate = {{dt}} <br>
+
+            Hiredate = {{dt|date:'D d-M-Y H:i:s A'}} <br>
+
+            Hiredate = {{dt|date:"DATE_FORMAT"}} <br>
+
+            Hiredate = {{dt|date:"DATETIME_FORMAT"}} <br>
+
+            Hiredate = {{dt|date:"SHORT_DATE_FORMAT"}} <br>
+
+            Hiredate = {{dt|date:"SHORT_DATETIME_FORMAT"}} <br>
+
+            Hiredate = {{dt|date:"TIME_FORMAT"}} <br>
+
+        </h3>
+        {%endblock%}
+    </body>
+    </html>

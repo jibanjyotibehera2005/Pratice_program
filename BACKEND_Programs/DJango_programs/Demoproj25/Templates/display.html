@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <table border="4">
+    <tr>
+        <th>EmpId</th>
+        <th>EName</th>
+        <th>Job</th>
+        <th>Salary</th>
+        <th>DeptId</th>
+    </tr>
+
+    {% for emp in emps %}
+    <tr>
+        <td>{{ emp.empid }}</td>
+        <td>{{ emp.ename }}</td>
+        <td>{{ emp.job }}</td>
+        <td>{{ emp.salary }}</td>
+        <td>{{ emp.deptid }}</td>
+    </tr>
+    {% endfor %}
+</table>
+</body>
+</html>

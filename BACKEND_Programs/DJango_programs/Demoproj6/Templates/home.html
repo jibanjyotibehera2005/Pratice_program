@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <form action="add" method="POST">
+        {% csrf_token %}
+        Enter 1st value:<input type="text" name="n1" style="font-size:large"><br><br>
+        Enter 2nd value:<input type="text" name="n2" style="font-size:large"><br><br>
+        <input type="submit" value="calculate">
+</body>
+</html>

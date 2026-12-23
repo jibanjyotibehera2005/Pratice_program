@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>{{vals|first}}</h3>
+    <h3>{{vals|last}}</h3>
+    <h3>{{vals}}</h3>
+    {%for  els in vals%}
+                <p>{{ele}}</p>
+    {% endfor %}
+
+</body>
+</html>

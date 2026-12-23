@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+    {%load static%}
+<head>
+         
+    <title>{% block title%}NARESH NIT {% endblock %}</title>
+    <link href="{ %static 'css/demo.css'%}" rel="stylesheet">
+</head>
+<body>
+    <h2> Welcome NIT </h2>
+    {% block content%}
+    {% endblock %}
+</body>
+</html>
